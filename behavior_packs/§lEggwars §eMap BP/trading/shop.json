@@ -1,0 +1,312 @@
+{
+	"tiers": [
+		{
+			"trades": [
+				{
+					"wants": [ 
+						{
+							"item": "iron_ingot",
+							"quantity": {
+								"min": 16,
+								"max": 16
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "stone_sword"
+						}
+					]
+				},
+				{
+					"wants": [ 
+						{
+							"item": "gold_ingot",
+							"quantity": {
+								"min": 14,
+								"max": 14
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "iron_sword"
+						}
+					]
+				},
+				{
+					"wants": [ 
+						{
+							"item": "diamond",
+							"quantity": {
+								"min": 16,
+								"max": 16
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "diamond_sword"
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "diamond",
+							"quantity": {
+								"min": 28,
+								"max": 28
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "netherite_sword"
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "iron_ingot",
+							"quantity": {
+								"min": 12,
+								"max": 12
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "wool",
+							"quantity": {
+								"min": 32,
+								"max": 32
+							}
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "gold_ingot",
+							"quantity": {
+								"min": 8,
+								"max": 8
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "oak_planks",
+							"quantity": {
+								"min": 4,
+								"max": 4
+							}
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "gold_ingot",
+							"quantity": {
+								"min": 16,
+								"max": 16
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "stone",
+							"quantity": {
+								"min": 8,
+								"max": 8
+							}
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "diamond",
+							"quantity": {
+								"min": 16,
+								"max": 16
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "obsidian",
+							"quantity": {
+								"min": 2,
+								"max": 2
+							}
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "iron_ingot",
+							"quantity": {
+								"min": 12,
+								"max": 12
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "wooden_pickaxe"
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "iron_ingot",
+							"quantity": {
+								"min": 24,
+								"max": 24
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "stone_pickaxe"
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "gold_ingot",
+							"quantity": {
+								"min": 12,
+								"max": 12
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "iron_pickaxe"
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "diamond",
+							"quantity": {
+								"min": 14,
+								"max": 14
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "diamond_pickaxe"
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "diamond",
+							"quantity": {
+								"min": 32,
+								"max": 32
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "netherite_pickaxe"
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "iron_ingot",
+							"quantity": {
+								"min": 12,
+								"max": 12
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "wooden_axe"
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "iron_ingot",
+							"quantity": {
+								"min": 24,
+								"max": 24
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "stone_axe"
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "gold_ingot",
+							"quantity": {
+								"min": 12,
+								"max": 12
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "iron_axe"
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "diamond",
+							"quantity": {
+								"min": 14,
+								"max": 14
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "diamond_axe"
+						}
+					]
+				},
+				{
+					"wants": [
+						{
+							"item": "diamond",
+							"quantity": {
+								"min": 32,
+								"max": 32
+							}
+						}
+					],
+					"gives": [
+						{
+							"item": "netherite_axe"
+						}
+					]
+				}
+			]
+		}
+	]
+}

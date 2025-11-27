@@ -1,0 +1,59 @@
+{
+	"format_version": "1.16.0",
+	"minecraft:entity": {
+	  "description": {
+		"identifier": "eggwars:shop",
+		"is_spawnable": true,
+		"is_summonable": true,
+		"is_experimental": false
+	  },
+	  "components": {
+		"minecraft:trade_table": {
+			"convert_trades_economy": false,
+			"display_name": "  §0Tienda de\n§dHerramientas§f",
+			"new_screen": true,
+			"persist_trades": true,
+			"table": "trading/shop.json"
+		},
+		"minecraft:scale": {
+		  "value": 1
+		},
+		"minecraft:behavior.look_at_player": {
+		  "look_distance": 8,
+		  "probability": 0.025
+		},
+		"minecraft:type_family": {
+		  "family": [
+			"villager"
+		  ]
+		},
+		"minecraft:fire_immune": {},
+		"minecraft:damage_sensor": {
+		  "triggers": {
+			"cause": "all",
+			"deals_damage": false
+		  }
+		},
+		"minecraft:health": {
+		  "value": 1000
+		},
+		"minecraft:physics": {
+		  "has_collision": true,
+		  "has_gravity": true
+		},
+		"minecraft:pushable": {
+		  "is_pushable": false
+		},
+		"minecraft:collision_box": {
+		  "width": 0.6,
+		  "height": 1.9
+		},
+		"minecraft:nameable": {
+		  "always_show": true,
+		  "allow_name_tag_renaming": true
+		}
+	  },
+	  "events": {}
+	}
+  }
+  

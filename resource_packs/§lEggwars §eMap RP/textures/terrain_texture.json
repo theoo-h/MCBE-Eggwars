@@ -1,0 +1,11 @@
+{
+	"num_mip_levels": 4,
+	"padding": 8,
+	"resource_pack_name": "§lEggwars §eMap",
+	"texture_name": "atlas.terrain",
+	"texture_data": {
+		"eggwars_team_egg": {
+			"textures": "textures/blocks/dragon_egg"
+		}
+	}
+}

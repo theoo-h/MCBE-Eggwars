@@ -1,0 +1,33 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "eggwars:shop",
+			"materials": {
+				"default": "entity"
+			},
+			"textures": {
+				"default": "textures/entity/shop"
+			},
+			"geometry": {
+				"default": "geometry.shop"
+			},
+			"render_controllers": [
+				"controller.render.shop"
+			],
+			"scripts": {
+				"scale": "0.9375"
+			},
+			"animations": {
+				"general": "animation.villager.general",
+				"look_at_target": "animation.common.look_at_target",
+				"move": "animation.villager.move",
+				"baby_transform": "animation.villager.baby_transform"
+			},
+			"spawn_egg": {
+				"base_color": "#967025",
+				"overlay_color": "#5c4134"
+			}
+		}
+	}
+}

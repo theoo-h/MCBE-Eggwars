@@ -1,0 +1,4 @@
+pack.name=§lEggwars §eMap BP
+pack.description=Eggwars Map
+multiplayer.player.joined= §i[§a+§i] §r%s se ha unido al juego
+multiplayer.player.left= §i[§c-§i] §r%s se ha desconectado del juego

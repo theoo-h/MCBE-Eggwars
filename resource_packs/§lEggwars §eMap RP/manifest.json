@@ -1,0 +1,52 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"TheoDev"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.6"
+			],
+			"dash": [
+				"github:bridge-core/dash-compiler#8fa35c73292f6382747d0f411fca26431a6d2c8e"
+			]
+		}
+	},
+	"header": {
+		"name": "pack.name",
+		"description": "pack.description",
+		"min_engine_version": [
+			1,
+			20,
+			30
+		],
+		"uuid": "1675925e-6ffa-4c44-91d2-61d14dd43a49",
+		"version": [
+			1,
+			0,
+			0
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "0c11e0a9-e1f2-4603-8c28-349ae26d4dfb",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "d0ac4235-8484-4a87-90bd-261225e2def0",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}

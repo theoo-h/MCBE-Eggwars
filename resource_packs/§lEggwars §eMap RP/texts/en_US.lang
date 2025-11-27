@@ -1,0 +1,5 @@
+pack.name=§lEggwars §eMap RP
+pack.description=Eggwars Map
+tile.eggwars:team_egg.name=Eggwars Egg
+item.spawn_egg.entity.eggwars:shop.name=Trader Shop
+entity.eggwars:shop.name=Trader Shop

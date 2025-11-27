@@ -1,0 +1,1 @@
+scriptevent eggwars:reload wools

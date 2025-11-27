@@ -1,0 +1,50 @@
+{
+	"format_version": "1.20.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "eggwars:team_egg",
+			"properties": {
+				"eggwars:team": [
+					"null",
+					"red",
+					"blue",
+					"yellow",
+					"green"
+				]
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.team_egg",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "eggwars_team_egg",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:collision_box": {
+				"origin": [
+					-6,
+					0,
+					-7
+				],
+				"size": [
+					12,
+					14,
+					13
+				]
+			},
+			"minecraft:selection_box": {
+				"origin": [
+					-6,
+					0,
+					-7
+				],
+				"size": [
+					12,
+					14,
+					13
+				]
+			}
+		}
+	}
+}
